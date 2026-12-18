@@ -5,6 +5,9 @@ This project represents an end-to-end data analytics workflow designed to demons
 The project uses Python, MySQL, and Power BI to transform raw customer data into meaningful business insights. It covers the complete analytical process, from data cleaning and transformation to SQL-based business analysis and interactive dashboard development.
 
 ---
+## 🌐 Project Report
+
+[View Project Report](https://abhilashchitte.github.io/Customer-Behavior-Analysis-Business-Intelligence-Project/)
 
 ## 📌 Project Overview
 
